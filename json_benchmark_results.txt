@@ -1,0 +1,26 @@
+JSON BENCHMARK RAW RESULTS
+==========================
+encoding/json        encode   small        171 ns      1 allocs     80 B    67 B payload
+encoding/json        decode   small        831 ns      7 allocs    296 B    67 B payload
+goccy/go-json        encode   small         89 ns      1 allocs     80 B    67 B payload
+goccy/go-json        decode   small        173 ns      2 allocs    128 B    67 B payload
+bytedance/sonic      encode   small        117 ns      2 allocs    102 B    67 B payload
+bytedance/sonic      decode   small        221 ns      3 allocs    168 B    67 B payload
+valyala/fastjson     encode   small         92 ns      1 allocs     80 B    67 B payload
+fastjson             decode   small         86 ns      0 allocs      0 B    67 B payload
+encoding/json        encode   medium      27.4 µs      8 allocs   2.0 KB  1.6 KB payload
+encoding/json        decode   medium      96.0 µs     37 allocs   2.6 KB  1.6 KB payload
+goccy/go-json        encode   medium      13.4 µs      2 allocs   1.8 KB  1.6 KB payload
+goccy/go-json        decode   medium      25.1 µs     21 allocs   2.7 KB  1.6 KB payload
+bytedance/sonic      encode   medium       959 ns      3 allocs   2.0 KB  1.6 KB payload
+bytedance/sonic      decode   medium      16.6 µs     11 allocs   2.7 KB  1.6 KB payload
+valyala/fastjson     encode   medium      14.1 µs      2 allocs   1.8 KB  1.6 KB payload
+fastjson             decode   medium       540 ns      0 allocs      0 B  1.6 KB payload
+encoding/json        encode   large     2813.4 µs    114 allocs 107.7 KB 101.4 KB payload
+encoding/json        decode   large        1.4 ms  10181 allocs 403.3 KB 101.4 KB payload
+goccy/go-json        encode   large     1990.3 µs      6 allocs 107.4 KB 101.4 KB payload
+goccy/go-json        decode   large     4932.4 µs   7171 allocs 378.8 KB 101.4 KB payload
+bytedance/sonic      encode   large     1196.5 µs      5 allocs 106.2 KB 101.4 KB payload
+bytedance/sonic      decode   large     3495.7 µs   3050 allocs 420.8 KB 101.4 KB payload
+valyala/fastjson     encode   large     2008.1 µs      6 allocs 107.4 KB 101.4 KB payload
+fastjson             decode   large     1278.0 µs      0 allocs      0 B 101.4 KB payload
